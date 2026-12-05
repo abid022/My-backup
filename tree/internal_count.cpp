@@ -23,11 +23,9 @@ int internal_count(node *root){
     
     if(root == NULL) return 0;
     
-    if(root->left == NULL && root->right == NULL){
-        return 0;
-    }
     
-    return 1 + internal_count(root->left) + internal_count(root->right);
+    
+    return root->data + internal_count(root->left) + internal_count(root->right);
     
     
     
