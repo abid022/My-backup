@@ -19,13 +19,13 @@ node *newnode(int value){
     return tem;
     
 }
-int internal_count(node *root){
+int internal_count_data(node *root){
     
     if(root == NULL) return 0;
     
     
     
-    return root->data + internal_count(root->left) + internal_count(root->right);
+    return root->data + internal_count_data(root->left) + internal_count_data(root->right);
     
     
     
@@ -45,6 +45,6 @@ int main() {
     root->left->left->right=newnode(70);
     
     
-    cout<<internal_count(root);
+    cout<<internal_count_data(root);
 
 }
